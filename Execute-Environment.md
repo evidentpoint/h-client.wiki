@@ -13,7 +13,7 @@ Originally line 3 was: `export CLIENT_URL=http://localhost:3001/hypothesis`, but
 ## Hypothesis Client  
 ```  
 cd <path_to_h_client_repo>
-export SIDEBAR_APP_URL=http://localhost:5000
+export SIDEBAR_APP_URL=http://localhost:5000/app.html
 gulp watch
 ```  
 
