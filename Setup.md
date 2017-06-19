@@ -13,7 +13,7 @@ https://h.readthedocs.io/en/latest/developing/install/#installing-the-system-dep
 4. Set up the client by reading and following:  
 https://h.readthedocs.io/projects/client/en/latest/developers/developing/ 
 **Note:** Similarly with the server, you'll want to use our version: `git@github.com:evidentpoint/h-client.git`  
-Run `export SIDEBAR_APP_URL=http://localhost:5000` to point to the server and `gulp watch` to start the client  
+Run `export SIDEBAR_APP_URL=http://localhost:5000/app.html` to point to the server and `gulp watch` to start the client  
 
 5. Get frozen Readium-JS omni-repo:  
 https://github.com/evidentpoint/dlts-readium-js-viewer.git  
